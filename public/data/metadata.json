@@ -1,10 +1,10 @@
 {
-  "lastSync": "2026-12-13T13:38:18.453550+00:00",
+  "lastSync": "2026-12-13T19:27:21.540337+00:00",
   "status": "ok",
-  "sourceRows": 6939,
-  "validRows": 6939,
-  "newRows": 1912,
-  "totalRows": 6912,
+  "sourceRows": 6980,
+  "validRows": 6980,
+  "newRows": 1953,
+  "totalRows": 6953,
   "columns": {
     "title": "Tiêu đề (Headline)",
     "summary": "Thông tin chính & Số liệu (Main Information & Figures)",
